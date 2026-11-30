@@ -14,7 +14,7 @@ def main():
     excuse = "Gym's closed for emergency squirrel removal again"
     output_path = os.path.join(output_dir, 'entry.txt')
     
-    with open(output_path, 'w') as f:
+    with open(output_path, 'w', encoding='utf-8') as f:
         f.write(excuse)
     
     return 0
